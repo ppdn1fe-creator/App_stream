@@ -1,0 +1,202 @@
+[
+    {
+        "nombre": "El padrino",
+        "año": 1972,
+        "genero": "Drama / Crimen",
+        "pais": "Estados Unidos",
+        "resumen": "La familia Corleone, encabezada por Vito Corleone, intenta mantener su poder dentro del mundo del crimen organizado mientras enfrenta conflictos familiares y amenazas de otras organizaciones.",
+        "imagen": "https://picsum.photos/seed/pelicula01/800/450"
+    },
+    {
+        "nombre": "Volver al futuro",
+        "año": 1985,
+        "genero": "Ciencia ficción / Aventura",
+        "pais": "Estados Unidos",
+        "resumen": "Marty McFly viaja accidentalmente al pasado en un automóvil convertido en máquina del tiempo y debe conseguir que sus padres se conozcan para asegurar su propia existencia.",
+        "imagen": "https://picsum.photos/seed/pelicula02/800/450"
+    },
+    {
+        "nombre": "Parásitos",
+        "año": 2019,
+        "genero": "Drama / Suspenso",
+        "pais": "Corea del Sur",
+        "resumen": "Una familia con dificultades económicas consigue entrar poco a poco al servicio de una familia adinerada, pero sus engaños desencadenan consecuencias inesperadas.",
+        "imagen": "https://picsum.photos/seed/pelicula03/800/450"
+    },
+    {
+        "nombre": "Coco",
+        "año": 2017,
+        "genero": "Animación / Aventura",
+        "pais": "Estados Unidos",
+        "resumen": "Miguel, un niño que sueña con ser músico, llega al mundo de los muertos durante la celebración del Día de Muertos y descubre secretos sobre la historia de su familia.",
+        "imagen": "https://picsum.photos/seed/pelicula04/800/450"
+    },
+    {
+        "nombre": "El viaje de Chihiro",
+        "año": 2001,
+        "genero": "Animación / Fantasía",
+        "pais": "Japón",
+        "resumen": "Una niña queda atrapada en un mundo habitado por espíritus y criaturas extraordinarias. Para salvar a sus padres y regresar a casa, deberá trabajar en una misteriosa casa de baños.",
+        "imagen": "https://picsum.photos/seed/pelicula05/800/450"
+    },
+    {
+        "nombre": "Titanic",
+        "año": 1997,
+        "genero": "Romance / Drama",
+        "pais": "Estados Unidos",
+        "resumen": "Durante el viaje inaugural del Titanic, dos jóvenes de distintas clases sociales se enamoran mientras el barco se dirige hacia una tragedia histórica.",
+        "imagen": "https://picsum.photos/seed/pelicula06/800/450"
+    },
+    {
+        "nombre": "Interestelar",
+        "año": 2014,
+        "genero": "Ciencia ficción / Drama",
+        "pais": "Estados Unidos",
+        "resumen": "Un grupo de exploradores viaja a través de un agujero de gusano en busca de un planeta habitable que permita a la humanidad sobrevivir ante una crisis en la Tierra.",
+        "imagen": "https://picsum.photos/seed/pelicula07/800/450"
+    },
+    {
+        "nombre": "Amélie",
+        "año": 2001,
+        "genero": "Comedia / Romance",
+        "pais": "Francia",
+        "resumen": "Amélie es una joven parisina que decide mejorar en secreto la vida de las personas que la rodean, mientras aprende a enfrentar sus propios deseos y sentimientos.",
+        "imagen": "https://picsum.photos/seed/pelicula08/800/450"
+    },
+    {
+        "nombre": "La vida es bella",
+        "año": 1997,
+        "genero": "Drama / Comedia",
+        "pais": "Italia",
+        "resumen": "Un padre utiliza su imaginación y sentido del humor para proteger a su pequeño hijo del horror de un campo de concentración durante la Segunda Guerra Mundial.",
+        "imagen": "https://picsum.photos/seed/pelicula09/800/450"
+    },
+    {
+        "nombre": "Gladiador",
+        "año": 2000,
+        "genero": "Acción / Drama histórico",
+        "pais": "Estados Unidos / Reino Unido",
+        "resumen": "Un general romano es traicionado y convertido en esclavo. Como gladiador, busca justicia y se enfrenta al emperador que destruyó su vida.",
+        "imagen": "https://picsum.photos/seed/pelicula10/800/450"
+    },
+    {
+        "nombre": "Jurassic Park",
+        "año": 1993,
+        "genero": "Ciencia ficción / Aventura",
+        "pais": "Estados Unidos",
+        "resumen": "Un parque temático poblado por dinosaurios clonados pierde el control de sus sistemas de seguridad y convierte una visita de prueba en una lucha por sobrevivir.",
+        "imagen": "https://picsum.photos/seed/pelicula11/800/450"
+    },
+    {
+        "nombre": "El señor de los anillos: La comunidad del anillo",
+        "año": 2001,
+        "genero": "Fantasía / Aventura",
+        "pais": "Nueva Zelanda / Estados Unidos",
+        "resumen": "Frodo Bolsón emprende un peligroso viaje para destruir un anillo de gran poder, acompañado por un grupo de aliados de distintas razas y pueblos.",
+        "imagen": "https://picsum.photos/seed/pelicula12/800/450"
+    },
+    {
+        "nombre": "Toy Story",
+        "año": 1995,
+        "genero": "Animación / Comedia",
+        "pais": "Estados Unidos",
+        "resumen": "Los juguetes de un niño cobran vida cuando los humanos no los observan. Woody, el juguete favorito, debe adaptarse a la llegada del moderno Buzz Lightyear.",
+        "imagen": "https://picsum.photos/seed/pelicula13/800/450"
+    },
+    {
+        "nombre": "Whiplash",
+        "año": 2014,
+        "genero": "Drama / Música",
+        "pais": "Estados Unidos",
+        "resumen": "Un joven baterista de jazz busca alcanzar la excelencia musical bajo la exigencia extrema de un instructor cuya metodología pone a prueba sus límites.",
+        "imagen": "https://picsum.photos/seed/pelicula14/800/450"
+    },
+    {
+        "nombre": "Ciudad de Dios",
+        "año": 2002,
+        "genero": "Drama / Crimen",
+        "pais": "Brasil",
+        "resumen": "A través de la mirada de un joven que desea convertirse en fotógrafo, la película retrata la violencia, las pandillas y la vida en una comunidad de Río de Janeiro.",
+        "imagen": "https://picsum.photos/seed/pelicula15/800/450"
+    },
+    {
+        "nombre": "Mad Max: Furia en el camino",
+        "año": 2015,
+        "genero": "Acción / Ciencia ficción",
+        "pais": "Australia / Estados Unidos",
+        "resumen": "En un desierto posapocalíptico, Max se une a Furiosa para ayudar a un grupo de mujeres a escapar de un gobernante tiránico.",
+        "imagen": "https://picsum.photos/seed/pelicula16/800/450"
+    },
+    {
+        "nombre": "El laberinto del fauno",
+        "año": 2006,
+        "genero": "Fantasía oscura / Drama",
+        "pais": "España / México",
+        "resumen": "En la España de posguerra, una niña descubre un laberinto fantástico y recibe una serie de pruebas que se entrelazan con la dura realidad que vive su familia.",
+        "imagen": "https://picsum.photos/seed/pelicula17/800/450"
+    },
+    {
+        "nombre": "Buscando a Nemo",
+        "año": 2003,
+        "genero": "Animación / Aventura",
+        "pais": "Estados Unidos",
+        "resumen": "Un pez payaso emprende un largo viaje por el océano para encontrar a su hijo, mientras el pequeño Nemo intenta regresar a casa desde una pecera.",
+        "imagen": "https://picsum.photos/seed/pelicula18/800/450"
+    },
+    {
+        "nombre": "Parque Jurásico: El mundo perdido",
+        "año": 1997,
+        "genero": "Ciencia ficción / Aventura",
+        "pais": "Estados Unidos",
+        "resumen": "Una expedición viaja a una isla donde viven dinosaurios en libertad y descubre que observarlos de cerca puede tener consecuencias peligrosas.",
+        "imagen": "https://picsum.photos/seed/pelicula19/800/450"
+    },
+    {
+        "nombre": "Roma",
+        "año": 2018,
+        "genero": "Drama",
+        "pais": "México",
+        "resumen": "En la Ciudad de México de los años setenta, una trabajadora doméstica acompaña a una familia de clase media mientras atraviesa cambios personales y sociales.",
+        "imagen": "https://picsum.photos/seed/pelicula20/800/450"
+    },
+    {
+        "nombre": "El gran hotel Budapest",
+        "año": 2014,
+        "genero": "Comedia / Aventura",
+        "pais": "Estados Unidos / Alemania",
+        "resumen": "Un conserje legendario y su joven ayudante se ven envueltos en un conflicto por una valiosa obra de arte y una herencia familiar.",
+        "imagen": "https://picsum.photos/seed/pelicula21/800/450"
+    },
+    {
+        "nombre": "Tiempos modernos",
+        "año": 1936,
+        "genero": "Comedia / Cine mudo",
+        "pais": "Estados Unidos",
+        "resumen": "Un trabajador de una fábrica intenta adaptarse a un mundo industrial cada vez más mecanizado, enfrentándose a situaciones cómicas y dificultades sociales.",
+        "imagen": "https://picsum.photos/seed/pelicula22/800/450"
+    },
+    {
+        "nombre": "Una separación",
+        "año": 2011,
+        "genero": "Drama",
+        "pais": "Irán",
+        "resumen": "La decisión de una pareja de separarse desencadena un conflicto legal y familiar que revela dilemas morales y sociales desde distintas perspectivas.",
+        "imagen": "https://picsum.photos/seed/pelicula23/800/450"
+    },
+    {
+        "nombre": "El secreto de sus ojos",
+        "año": 2009,
+        "genero": "Drama / Misterio",
+        "pais": "Argentina",
+        "resumen": "Un empleado judicial jubilado retoma un caso de asesinato que marcó su vida y busca respuestas mientras recuerda una historia de amor inconclusa.",
+        "imagen": "https://picsum.photos/seed/pelicula24/800/450"
+    },
+    {
+        "nombre": "Spider-Man: Un nuevo universo",
+        "año": 2018,
+        "genero": "Animación / Acción",
+        "pais": "Estados Unidos",
+        "resumen": "Miles Morales descubre sus poderes y conoce a otras versiones de Spider-Man provenientes de universos distintos, quienes deben colaborar para salvar sus realidades.",
+        "imagen": "https://picsum.photos/seed/pelicula25/800/450"
+    }
+]
